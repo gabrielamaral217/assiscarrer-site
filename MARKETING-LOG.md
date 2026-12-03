@@ -2,7 +2,7 @@
 
 > **Arquivo de contexto vivo.** Lê isso antes de qualquer mudança relacionada ao plano de marketing.
 > Origem: `planomarketingassiscarrer.pdf` (raiz do repo).
-> Última atualização: **2026-11-20** · Teto do Ads para R$ 4 · Site fora do ar 11-13/11 (domínio na Wix) · Portuga Bake Shop nas referências · Revisão do anúncio de Black Friday no Ads · Claude conectado ao Google Ads (API) · Faixa de Black Friday no topo do site · Bairros de toda SJC · Black Friday com a identidade da marca · Páginas de SJC para IA (FAQ, dados estruturados, llms.txt) · LP de Black Friday (carrossel maior, logos de clientes, botão para o site) · Otimização mobile antes do Meta Ads (fotos leves, PT como padrão, fontes woff2, logo branco em fundo escuro) · Correção de atribuição GA4 + `canal.js`
+> Última atualização: **2026-12-02** · Fim da Black Friday no Ads · Teto do Ads para R$ 4 · Site fora do ar 11-13/11 (domínio na Wix) · Portuga Bake Shop nas referências · Revisão do anúncio de Black Friday no Ads · Claude conectado ao Google Ads (API) · Faixa de Black Friday no topo do site · Bairros de toda SJC · Black Friday com a identidade da marca · Páginas de SJC para IA (FAQ, dados estruturados, llms.txt) · LP de Black Friday (carrossel maior, logos de clientes, botão para o site) · Otimização mobile antes do Meta Ads (fotos leves, PT como padrão, fontes woff2, logo branco em fundo escuro) · Correção de atribuição GA4 + `canal.js`
 
 ---
 
@@ -179,6 +179,14 @@
 ---
 
 ## 📅 Histórico (ordem cronológica reversa)
+
+### 2026-12-02 · Fim da Black Friday no Ads e balanço 24/11–01/12
+- **Anúncio de BF (830870387488) pausado** e sitelink "Black Friday 25%" desvinculado em 02/12 (a regra automática de 01/12 não tinha sido criada). A promoção (asset 437341147804) já tinha datas até 30/11. Página e faixa do site encerram sozinhas.
+- 24/11–01/12 x 16–23/11: 63 x 47 cliques, R$ 232 x R$ 127, **4 x 2 contatos pelo Ads** (3 formulários + 1 conversa, todos de 24 a 26/11), 4 ligações pelo anúncio. De 27/11 a 01/12, R$ 138 sem contato.
+- Com o teto de R$ 4: parcela de impressões ~61%, topo 50% (era ~30%), CPC médio ~R$ 3,80; verba passou a ser gasta inteira.
+- Notas: "arquiteto sjc" e "arquiteto jacareí" de 1 para 3; "arquiteto taubaté" segue 1 (R$ 31 sem contato); "reforma apartamento sjc" R$ 26 sem contato.
+- Lista de WhatsApp da BF: nenhuma sessão com utm_source=whatsapp.
+- Pendente: quantos contratos fecharam na condição de BF.
 
 ### 2026-11-20 · Teto de lance do Ads de R$ 3 para R$ 4
 - Semana 16–20/11: 22 cliques, R$ 58, cerca de 3 contatos (2 WhatsApp, 1 formulário). Gasto de ~R$ 12/dia num orçamento de R$ 25.
