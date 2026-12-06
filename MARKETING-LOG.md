@@ -183,7 +183,7 @@
 ### 2026-12-06 · Logo oficial para fundo escuro (branco + areia)
 - Mood board da marca montado (artifact privado do Gabriel) com logos, 6 cores (#224468, #A96E3E, #985F34, #1C2D40, #C79872, #F5F0EB), Cormorant Garamond + Now e fotos de projetos.
 - O arquivo `logo-horizontal-negativo*.png` tem símbolo e "ARQUITETURA" em azul-marinho e some em fundo escuro. O do rodapé (`logobranco_pq.png`, nome branco + cobre #A96E3E) tem contraste fraco (3,3:1) nos traços finos.
-- **Decisão do Gabriel:** versão oficial para fundo escuro = nome branco + símbolo e ARQUITETURA em areia #C79872 (contraste 5,4:1). Arquivo: `images/logo/logo-horizontal-branco-areia.png` (1400 px, gerado do logo original recolorido). Site ainda não trocado.
+- **Decisão do Gabriel:** versão oficial para fundo escuro = nome branco + símbolo e ARQUITETURA em areia #C79872 (contraste 5,4:1). Arquivo: `images/logo/logo-horizontal-branco-areia.png` (1400 px, gerado do logo original recolorido). **No site:** `logobranco_pq.png` (navbar clara sobre o topo + rodapé, 18 usos) recolorido no mesmo arquivo, cobre → areia, mesmo tamanho 1000×132.
 - Pendentes de marca: logo em vetor (SVG/AI/PDF) e licença da fonte Herokid (só versão DEMO).
 
 ### 2026-12-02 · Fim da Black Friday no Ads e balanço 24/11–01/12
