@@ -190,7 +190,7 @@
 - **Medição:** `momento_select`, `whatsapp_click`, `lead_form_submit` e `scroll_75` com `page: 'lp-2027'`; mesma conversão do Ads e `Lead` no Pixel. As tags só carregam no domínio oficial. `canal.js` marca Google/Meta.
 - **robots.txt:** `Disallow: /lp-2027.html`, como nas outras LPs pagas.
 - **Ads:** nada mudou na conta. O Gabriel decidiu deixar como está até janeiro; levar anúncios para esta página depende do OK dele.
-- **A confirmar com as arquitetas:** casa do zero e execução de obra, o termo "acompanhamento da obra" e a nota 4,9 no Google.
+- **Confirmado pelo Gabriel (27/12):** o escritório faz casa do zero e executa obra; "acompanhamento da obra" está certo; a nota no Google hoje é 5 (corrigida nesta página, antes 4,9). `lp-apartamento-v2.html` e `lp-black-friday.html` ainda mostram 4,9.
 
 ### 2026-12-06 · Logo oficial para fundo escuro (branco + areia)
 - Mood board da marca montado (artifact privado do Gabriel) com logos, 6 cores (#224468, #A96E3E, #985F34, #1C2D40, #C79872, #F5F0EB), Cormorant Garamond + Now e fotos de projetos.
