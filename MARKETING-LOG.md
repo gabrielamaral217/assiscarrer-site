@@ -2,7 +2,7 @@
 
 > **Arquivo de contexto vivo.** Lê isso antes de qualquer mudança relacionada ao plano de marketing.
 > Origem: `planomarketingassiscarrer.pdf` (raiz do repo).
-> Última atualização: **2026-12-06** · Logo oficial para fundo escuro · Fim da Black Friday no Ads · Teto do Ads para R$ 4 · Site fora do ar 11-13/11 (domínio na Wix) · Portuga Bake Shop nas referências · Revisão do anúncio de Black Friday no Ads · Claude conectado ao Google Ads (API) · Faixa de Black Friday no topo do site · Bairros de toda SJC · Black Friday com a identidade da marca · Páginas de SJC para IA (FAQ, dados estruturados, llms.txt) · LP de Black Friday (carrossel maior, logos de clientes, botão para o site) · Otimização mobile antes do Meta Ads (fotos leves, PT como padrão, fontes woff2, logo branco em fundo escuro) · Correção de atribuição GA4 + `canal.js`
+> Última atualização: **2026-12-27** · Landing page de 2027 no ar (ainda sem anúncio) · Logo oficial para fundo escuro · Fim da Black Friday no Ads · Teto do Ads para R$ 4 · Site fora do ar 11-13/11 (domínio na Wix) · Portuga Bake Shop nas referências · Revisão do anúncio de Black Friday no Ads · Claude conectado ao Google Ads (API) · Faixa de Black Friday no topo do site · Bairros de toda SJC · Black Friday com a identidade da marca · Páginas de SJC para IA (FAQ, dados estruturados, llms.txt) · LP de Black Friday (carrossel maior, logos de clientes, botão para o site) · Otimização mobile antes do Meta Ads (fotos leves, PT como padrão, fontes woff2, logo branco em fundo escuro) · Correção de atribuição GA4 + `canal.js`
 
 ---
 
@@ -48,6 +48,7 @@
 | Instagram | 🟡 | 7k seguidores · bio precisa update conforme plano (ver pendências) |
 | Meta Ads | ⏳ | Não iniciado · Pixel pronto pra ligar |
 | Visibilidade em IA (GEO) | 🟡 | 2026-11-04: páginas `arquiteta-sao-jose-dos-campos.html` e `projeto-de-interiores-sjc.html` com perguntas frequentes (FAQPage), cartão do escritório completo no `index.html` (fundadoras, endereço, serviços, área atendida), `llms.txt` e sitemap atualizado. **Regra do Gabriel: nada de preço nem prazo em número nas páginas** ("tudo é muito customizado"). Sem tradução EN. Acompanhamento mensal em Pendências |
+| Landing page 2027 | ✅ no ar, sem anúncio | `lp-2027.html` (noindex): casa nova, na planta, chaves, construção e reforma. `?momento=planta`, `chaves`, `construir` ou `reforma` abre o caso certo. Mensagem do WhatsApp começa com "Quero um projeto para 2027". Anúncios só em janeiro, com OK do Gabriel |
 | Black Friday 2026 | ✅ | `lp-black-friday.html` (noindex no robots): 25% em projeto + acompanhamento de obra, contrato assinado até 30/11/2026 23h59, 10 primeiros projetos. Frase do WhatsApp: "Quero a condição de Black Friday (25% no projeto)". Contagem regressiva; depois do prazo a página troca sozinha para "encerrada" e esconde o formulário |
 | Teste A/B LP mobile | 🟡 | A = `lp-apartamento.html` (controle) · B = `lp-apartamento-v2.html` (Apple-style, mobile-first). Split 50/50 via `ab-test.js`. Métrica: msgs WhatsApp recebidas. Variante inferida pela frase do prefill (sem código visível) · **2026-11-02:** v2 ganhou o mesmo formulário da v1 (mensagem começa com a frase da v2, "Vim pelo site, quero um orçamento de apartamento", seguida dos dados). Teste mantido. Histórico: as 4 mensagens "Vim pela landing de projeto residencial" (12 a 19/06) são de antes do A/B (21/06) e de quando a Pmax mandava 100% para a v1; depois de 21/06 o Search caiu na home e as LPs quase não tiveram tráfego. |
 | Toggle EN/PT | ✅ | `i18n.js` (novo) em todas as 7 páginas públicas (index, residencial, comercial, processo, lp-apartamento, lp-comercial, lp-apartamento-v2). Idioma padrão segue `navigator.language` do visitante; override manual persiste em `localStorage`. `proposta-assis-carrer.html` (proposta privada de cliente, bloqueada no robots.txt) ficou fora do escopo — não é página de navegação pública |
@@ -179,6 +180,17 @@
 ---
 
 ## 📅 Histórico (ordem cronológica reversa)
+
+### 2026-12-27 · Landing page de 2027
+
+- **Página:** `lp-2027.html`, para quem vai ter casa ou apartamento novo em 2027. Quatro casos em abas (comprei na planta, vou receber as chaves, vou construir, vou reformar), etapas, projetos, Flavia e Beatriz, perguntas e formulário que abre o WhatsApp. Visual do protótipo do novo layout, claro, em Now.
+- **Links por caso:** `?momento=planta|chaves|construir|reforma` abre a aba e preenche o formulário.
+- **Banner:** sala da Casa Real Ville, gerada do original (2160x3240) em 3 tamanhos `lp27-real-ville-sala-*.webp`.
+- **Textos:** curtos e diretos, sem preço nem prazo em número (decisão do Gabriel).
+- **Medição:** `momento_select`, `whatsapp_click`, `lead_form_submit` e `scroll_75` com `page: 'lp-2027'`; mesma conversão do Ads e `Lead` no Pixel. As tags só carregam no domínio oficial. `canal.js` marca Google/Meta.
+- **robots.txt:** `Disallow: /lp-2027.html`, como nas outras LPs pagas.
+- **Ads:** nada mudou na conta. O Gabriel decidiu deixar como está até janeiro; levar anúncios para esta página depende do OK dele.
+- **A confirmar com as arquitetas:** casa do zero e execução de obra, o termo "acompanhamento da obra" e a nota 4,9 no Google.
 
 ### 2026-12-06 · Logo oficial para fundo escuro (branco + areia)
 - Mood board da marca montado (artifact privado do Gabriel) com logos, 6 cores (#224468, #A96E3E, #985F34, #1C2D40, #C79872, #F5F0EB), Cormorant Garamond + Now e fotos de projetos.

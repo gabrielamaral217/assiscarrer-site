@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <!-- Página de anúncio: fora da busca orgânica, como as outras LPs -->
+  <meta name="robots" content="noindex" />
+  <title>Casa nova em 2027: projeto de arquitetura em SJC | Assis Carrer</title>
+  <meta name="description" content="Comprou na planta, vai receber as chaves, construir ou reformar em 2027? Fazemos o projeto em São José dos Campos e região." />
+  <meta property="og:title" content="Casa nova em 2027? Comece pelo projeto." />
+  <meta property="og:description" content="Para quem comprou na planta, vai receber as chaves, construir ou reformar em São José dos Campos e região." />
+  <meta property="og:image" content="https://www.assiscarrer-arquitetura.com/images/portfolio/opt/hero-celebration-life-vista.jpg" />
+
+  <!-- Medição: só carrega no site publicado, para o teste local não sujar o Analytics nem o Ads -->
+  <script>
+    if (/(^|\.)assiscarrer-arquitetura\.com$/.test(location.hostname)) {
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P6F5BN7Z');
+      var ga4=document.createElement('script');ga4.async=true;ga4.src='https://www.googletagmanager.com/gtag/js?id=G-DDECLK9VYV';document.head.appendChild(ga4);
+      window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','G-DDECLK9VYV');gtag('config','AW-18186496405');
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2037009416852160');fbq('track','PageView');
+    }
+  </script>
+
+  <style>
+    @font-face { font-family: 'Now'; src: url('fonts/Now-Light.woff2') format('woff2'); font-weight: 300; font-display: swap; }
+    @font-face { font-family: 'Now'; src: url('fonts/Now-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Now'; src: url('fonts/Now-Medium.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+
+    :root {
+      color-scheme: light;
+      --navy: #254467;
+      --dark: #1C2D40;
+      --copper: #985F34;   /* versão do dourado com contraste para texto e botão */
+      --sand: #C79872;
+      --paper: #FAF8F5;
+      --soft: #4b6481;
+      --line: rgba(37, 68, 103, .16);
+      --pad: clamp(24px, 4vw, 64px);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+    body { font-family: 'Now', system-ui, sans-serif; font-weight: 400; color: var(--navy); background: var(--paper); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+    h1, h2 { font-weight: 300; letter-spacing: -.02em; line-height: 1.08; text-wrap: balance; }
+    h2 { font-size: clamp(32px, 3.6vw, 52px); }
+    .over { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--copper); font-weight: 500; }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+    .sec { padding: clamp(72px, 9vw, 128px) 0; }
+    .lead { font-size: 18px; font-weight: 300; color: var(--soft); max-width: 56ch; margin-top: 20px; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 14px 28px; border: 1px solid transparent; font-size: 14px; font-weight: 500; letter-spacing: .06em; cursor: pointer; transition: background .2s, color .2s; }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-navy:hover { background: var(--dark); }
+    .btn-line { border-color: var(--copper); color: var(--copper); }
+    .btn-line:hover { background: var(--copper); color: #fff; }
+
+    /* Cabeçalho */
+    .hd { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+    .hd .wrap { max-width: none; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .hd img { height: 28px; width: auto; }
+    .hd .btn { min-height: 44px; padding: 10px 20px; white-space: nowrap; }
+
+    /* Topo */
+    .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: min(960px, calc(100vh - 72px)); }
+    .hero-t { padding: clamp(48px, 6vw, 96px) var(--pad); display: flex; flex-direction: column; justify-content: center; }
+    .hero h1 { font-size: clamp(42px, 5vw, 74px); margin: 22px 0 24px; }
+    .hero h1 span { display: block; text-wrap: balance; }
+    .hero .lead { margin-top: 0; }
+    .hero-c { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .prova { margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
+    .hero-f { position: relative; min-height: 420px; }
+    .hero-f img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; }
+    figcaption { font-size: 14px; color: var(--soft); padding-top: 12px; }
+    .hero-f figcaption { position: absolute; left: 0; bottom: 0; background: var(--navy); color: #fff; padding: 12px 20px; }
+
+    /* Momentos */
+    .mom { background: #fff; border-block: 1px solid var(--line); }
+    .tabs { display: none; margin-top: 48px; border-bottom: 1px solid var(--line); }
+    .js .tabs { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .tabs button { background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 18px 12px 18px 0; text-align: left; font-size: 18px; color: var(--soft); cursor: pointer; }
+    .tabs button:hover { color: var(--navy); }
+    .tabs button[aria-selected="true"] { color: var(--navy); font-weight: 500; border-color: var(--copper); }
+    .painel { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); align-items: center; padding-top: 48px; }
+    .painel[hidden] { display: none; }
+    .painel figure img { width: 100%; aspect-ratio: 4/5; max-height: 560px; object-fit: cover; }
+    .painel h3 { font-weight: 300; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.18; letter-spacing: -.01em; text-wrap: balance; }
+    .painel p { margin: 18px 0 26px; color: var(--soft); max-width: 58ch; }
+    .painel ul { list-style: none; border-top: 1px solid var(--line); margin-bottom: 32px; }
+    .painel li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+
+    /* Etapas */
+    .passos { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 56px; counter-reset: p; }
+    .passos li { counter-increment: p; border-top: 1px solid var(--navy); padding-top: 18px; }
+    .passos li::before { content: counter(p); display: block; font-size: 40px; font-weight: 300; line-height: 1; color: var(--copper); margin-bottom: 18px; }
+    .passos h3 { font-weight: 500; font-size: 18px; margin-bottom: 8px; }
+    .passos p { font-size: 16px; color: var(--soft); }
+
+    /* Projetos */
+    .proj { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 48px; }
+    .proj img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+
+    /* Quem faz */
+    .quem { background: var(--dark); color: #fff; }
+    .quem .wrap { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
+    .quem .over { color: var(--sand); }
+    .quem h2 { margin-top: 18px; }
+    .quem .lead { color: rgba(255, 255, 255, .8); }
+    .quem img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+    .falas { margin-top: 36px; border-top: 1px solid rgba(255, 255, 255, .2); }
+    .falas blockquote { padding: 18px 0; border-bottom: 1px solid rgba(255, 255, 255, .2); font-weight: 300; font-size: 18px; }
+    .falas p { padding-top: 16px; font-size: 15px; color: rgba(255, 255, 255, .8); }
+
+    /* Perguntas */
+    .faq { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(32px, 6vw, 96px); }
+    .faq details { border-bottom: 1px solid var(--line); }
+    .faq details:first-child { border-top: 1px solid var(--line); }
+    .faq summary { cursor: pointer; padding: 20px 40px 20px 0; font-size: 18px; list-style: none; position: relative; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; position: absolute; right: 8px; top: 14px; font-size: 26px; font-weight: 300; color: var(--copper); }
+    .faq details[open] summary::after { content: '–'; }
+    .faq details p { padding: 0 40px 22px 0; color: var(--soft); max-width: 64ch; }
+
+    /* Formulário */
+    .contato { background: #fff; border-top: 1px solid var(--line); }
+    .contato .wrap { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(32px, 6vw, 96px); }
+    .contato .btn-line { margin-top: 32px; }
+    form { display: grid; gap: 20px; }
+    label { display: block; font-size: 15px; font-weight: 500; margin-bottom: 8px; }
+    input, select { width: 100%; min-height: 52px; padding: 12px 14px; font-size: 16px; background: var(--paper); border: 1px solid #8a98a8; border-radius: 0; }
+    ::placeholder { color: #66778a; opacity: 1; }
+    form .btn { width: 100%; }
+    .nota { font-size: 15px; color: var(--soft); }
+    .ok { display: none; padding: 14px 16px; border: 1px solid var(--copper); color: var(--copper); }
+    .ok.show { display: block; }
+
+    .ft { background: var(--dark); color: rgba(255, 255, 255, .8); padding: 40px 0; font-size: 15px; }
+    .ft .wrap { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; justify-content: space-between; }
+    .ft img { height: 26px; width: auto; }
+
+    .wa { position: fixed; right: 20px; bottom: 20px; z-index: 30; width: 56px; height: 56px; border-radius: 50%; background: #127a35; color: #fff; display: grid; place-items: center; }
+    .wa.some { visibility: hidden; }
+    .wa svg { width: 30px; height: 30px; }
+
+    @media (max-width: 860px) {
+      .hd .wrap { height: 64px; }
+      .hd img { height: 21px; }
+      .hd .btn { padding: 8px 14px; }
+      .hero { grid-template-columns: 1fr; min-height: 0; }
+      .hero-t { padding-top: 40px; padding-bottom: 40px; }
+      .hero-c .btn { width: 100%; }
+      .prova { margin-top: 32px; }
+      .hero-f { min-height: 0; height: 60vh; }
+      .js .tabs { grid-template-columns: 1fr 1fr; margin-top: 32px; column-gap: 16px; border: 0; }
+      .tabs button { font-size: 16px; padding: 14px 0; margin: 0; border-bottom: 1px solid var(--line); }
+      .tabs button[aria-selected="true"] { box-shadow: inset 0 -2px 0 var(--copper); }
+      .painel, .quem .wrap, .faq, .contato .wrap { grid-template-columns: 1fr; }
+      .painel { padding-top: 32px; }
+      .painel figure { order: 2; }
+      .painel figure img { aspect-ratio: 1; }
+      .painel .btn { width: 100%; }
+      .passos { grid-template-columns: 1fr; gap: 28px; margin-top: 40px; }
+      .passos li { display: grid; grid-template-columns: 52px 1fr; }
+      .passos li::before { grid-row: span 2; font-size: 32px; }
+      .proj { grid-template-columns: 1fr; gap: 32px; }
+      .contato .btn-line { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="hd">
+    <div class="wrap">
+      <a href="index.html"><img src="images/logo/logo-horizontal-crop.png" alt="Assis Carrer Arquitetura, página inicial" /></a>
+      <a href="#contato" class="btn btn-navy">Falar do projeto</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-t">
+        <p class="over">Projetos para 2027</p>
+        <h1><span>Casa nova em 2027?</span> <span>Comece pelo projeto.</span></h1>
+        <p class="lead">Comprou na planta, vai receber as chaves, construir ou reformar? A gente faz o projeto de arquitetura e interiores em São José dos Campos e região.</p>
+        <div class="hero-c">
+          <a href="#contato" class="btn btn-navy">Falar do meu projeto</a>
+          <a href="#momento" class="btn btn-line">Ver o meu caso</a>
+        </div>
+        <p class="prova">Mais de 200 projetos desde 2019. Nota 4,9 no Google.</p>
+      </div>
+      <figure class="hero-f">
+        <img src="images/portfolio/opt/lp27-real-ville-sala-1440.webp" srcset="images/portfolio/opt/lp27-real-ville-sala-900.webp 900w, images/portfolio/opt/lp27-real-ville-sala-1440.webp 1440w, images/portfolio/opt/lp27-real-ville-sala-2160.webp 2160w" sizes="(max-width: 860px) 100vw, 50vw" alt="Sala de estar com sofás claros e jantar ao fundo, em madeira e azul" width="2160" height="3240" fetchpriority="high" />
+        <figcaption>Casa Real Ville</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec mom" id="momento">
+      <div class="wrap">
+        <h2>Em que momento você está?</h2>
+        <p class="lead">Escolha o seu caso e veja por onde começar.</p>
+
+        <div class="tabs" role="tablist" aria-label="Momento do imóvel">
+          <button type="button" role="tab" id="t-planta" aria-controls="p-planta" aria-selected="true">Comprei na planta</button>
+          <button type="button" role="tab" id="t-chaves" aria-controls="p-chaves" aria-selected="false" tabindex="-1">Vou receber as chaves</button>
+          <button type="button" role="tab" id="t-construir" aria-controls="p-construir" aria-selected="false" tabindex="-1">Vou construir</button>
+          <button type="button" role="tab" id="t-reforma" aria-controls="p-reforma" aria-selected="false" tabindex="-1">Vou reformar</button>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-planta" aria-labelledby="t-planta">
+          <figure>
+            <img src="images/portfolio/opt/hero-apto-integrado-3amb.webp" alt="Sala, jantar e cozinha contínuos com painel ripado de madeira" width="1400" height="933" loading="lazy" />
+            <figcaption>Apartamento integrado em SJC</figcaption>
+          </figure>
+          <div>
+            <h3>O projeto pode começar antes das chaves</h3>
+            <p>Com a planta da construtora, a gente já define onde ficam os móveis, as tomadas e a iluminação. Você chega na vistoria sabendo o que vai fazer.</p>
+            <ul>
+              <li>Posição dos móveis na planta</li>
+              <li>O que pedir à construtora, se ela aceitar mudanças</li>
+              <li>Imagens em 3D</li>
+              <li>Marcenaria e acabamentos escolhidos antes da entrega</li>
+            </ul>
+            <a href="#contato" class="btn btn-navy" data-momento="Comprei na planta">Já tenho a planta</a>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-chaves" aria-labelledby="t-chaves">
+          <figure>
+            <img src="images/portfolio/opt/case-enjoy-aquarius-sala.webp" alt="Sala integrada em tons claros com cozinha ao fundo" width="1400" height="933" loading="lazy" />
+            <figcaption>Apartamento Enjoy Aquarius</figcaption>
+          </figure>
+          <div>
+            <h3>Faça o projeto antes de comprar</h3>
+            <p>Quem compra piso e móveis sem projeto pode ter que quebrar ou trocar depois. A gente define tudo primeiro.</p>
+            <ul>
+              <li>Medição do imóvel</li>
+              <li>Tomadas, iluminação e ar-condicionado definidos antes do piso</li>
+              <li>Móveis e marcenaria na medida dos ambientes</li>
+              <li>Lista de compras, na ordem certa</li>
+            </ul>
+            <a href="#contato" class="btn btn-navy" data-momento="Vou receber as chaves">Quero planejar antes de comprar</a>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-construir" aria-labelledby="t-construir">
+          <figure>
+            <img src="images/portfolio/opt/lp27-real-ville-estar-1080.webp" alt="Sala de estar com pé-direito alto, painel azul e móvel de madeira" width="1080" height="1620" loading="lazy" />
+            <figcaption>Casa Real Ville</figcaption>
+          </figure>
+          <div>
+            <h3>A casa parte do terreno e da sua rotina</h3>
+            <p>A gente olha o sol, a vista e os vizinhos, e pergunta como a família vive. Depois faz a arquitetura e os interiores juntos.</p>
+            <ul>
+              <li>Arquitetura e interiores com a mesma equipe</li>
+              <li>Imagens em 3D antes da obra</li>
+              <li>Desenhos técnicos para a obra</li>
+            </ul>
+            <a href="#contato" class="btn btn-navy" data-momento="Vou construir">Quero falar da minha casa</a>
+          </div>
+        </div>
+
+        <div class="painel" role="tabpanel" id="p-reforma" aria-labelledby="t-reforma">
+          <figure>
+            <img src="images/portfolio/opt/case-cozinha-preta.webp" alt="Cozinha preta com marcenaria de madeira" width="900" height="1200" loading="lazy" />
+            <figcaption>Cozinha preta com madeira</figcaption>
+          </figure>
+          <div>
+            <h3>Decida tudo antes de quebrar</h3>
+            <p>Você conta o que incomoda hoje. A gente define o que muda, o que fica e por onde a obra começa.</p>
+            <ul>
+              <li>Medição do imóvel atual</li>
+              <li>Integração de ambientes, se a estrutura permitir</li>
+              <li>Obra em partes, se for melhor para você</li>
+              <li>Acompanhamento da obra, se você quiser</li>
+            </ul>
+            <a href="#contato" class="btn btn-navy" data-momento="Vou reformar">Quero planejar a reforma</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <h2>Como funciona</h2>
+        <ol class="passos">
+          <li><h3>Conversa</h3><p>Você conta como vive, do que precisa e quanto quer investir.</p></li>
+          <li><h3>Medidas e 3D</h3><p>A gente mede o imóvel, ou usa a planta, e mostra o projeto em imagens.</p></li>
+          <li><h3>Projeto executivo</h3><p>Desenhos e especificações para pedreiro, marceneiro e fornecedores.</p></li>
+          <li><h3>Obra</h3><p>A gente acompanha ou executa. Você escolhe.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:0">
+      <div class="wrap">
+        <h2>Alguns projetos</h2>
+        <div class="proj">
+          <figure><img src="images/portfolio/opt/car-case-believe-jantar-hd.webp" alt="Mesa de jantar com parede de pedra" width="746" height="933" loading="lazy" /><figcaption>Apartamento Believe</figcaption></figure>
+          <figure><img src="images/portfolio/opt/car-case-portal-victoria-hd.webp" alt="Sala e cozinha integradas com bancada de pedra" width="1080" height="1350" loading="lazy" /><figcaption>Apartamento Portal Victoria</figcaption></figure>
+          <figure><img src="images/portfolio/opt/car-case-varanda-gourmet-hd.webp" alt="Varanda gourmet com marcenaria verde e tijolinho" width="1080" height="1350" loading="lazy" /><figcaption>Varanda gourmet</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec quem">
+      <div class="wrap">
+        <img src="images/portfolio/opt/equipe.webp" alt="As arquitetas Flavia e Beatriz no escritório" width="900" height="1200" loading="lazy" />
+        <div>
+          <p class="over">Quem faz</p>
+          <h2>Flavia e Beatriz</h2>
+          <p class="lead">São as arquitetas do escritório, que fica no Jardim Aquarius. Antes de desenhar, elas perguntam como é a sua rotina.</p>
+          <div class="falas">
+            <blockquote>"Atenderam todos meus pedidos e o projeto ficou do jeito que eu sonhava."</blockquote>
+            <blockquote>"Recomendo pra quem busca excelência e humanidade no trabalho de arquitetura."</blockquote>
+            <p>Avaliações de clientes no Google</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap faq">
+        <h2>Perguntas frequentes</h2>
+        <div>
+          <details><summary>Ainda não tenho as chaves. Já dá para começar?</summary><p>Sim. Com a planta da construtora, a gente já trabalha o layout, a iluminação e a marcenaria. Depois da entrega, confere as medidas no local.</p></details>
+          <details><summary>Preciso fazer tudo de uma vez?</summary><p>Não. Você pode fazer o projeto completo e a obra em partes.</p></details>
+          <details><summary>Quanto custa o projeto?</summary><p>Depende do imóvel e do que você precisa. Depois da primeira conversa, a gente manda uma proposta.</p></details>
+          <details><summary>Vocês também fazem a obra?</summary><p>Sim. Você pode contratar só o projeto, o projeto com acompanhamento ou também a execução. Se já tem pedreiro ou marceneiro, pode trabalhar com ele.</p></details>
+          <details><summary>Atendem fora de São José dos Campos?</summary><p>Sim. Atendemos cidades do Vale do Paraíba, como Taubaté, Jacareí, Caçapava e Pindamonhangaba. As visitas são combinadas na primeira conversa.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec contato" id="contato">
+      <div class="wrap">
+        <div>
+          <h2>Vamos falar do seu projeto?</h2>
+          <p class="lead">Preencha os dados e continue pelo WhatsApp. Se tiver a planta do imóvel, mande por lá.</p>
+          <a href="https://wa.me/5512981534551?text=Ol%C3%A1!%20Quero%20um%20projeto%20para%202027." target="_blank" rel="noopener" class="btn btn-line" data-wa>Ir direto para o WhatsApp</a>
+        </div>
+        <form id="form27" method="post" action="#">
+          <div><label for="f-nome">Nome</label><input id="f-nome" name="nome" type="text" autocomplete="name" required /></div>
+          <div><label for="f-tel">WhatsApp</label><input id="f-tel" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(12) 90000-0000" required /></div>
+          <div>
+            <label for="f-momento">Em que momento você está?</label>
+            <select id="f-momento" name="momento" required>
+              <option value="">Selecione</option>
+              <option>Comprei na planta</option>
+              <option>Vou receber as chaves</option>
+              <option>Vou construir</option>
+              <option>Vou reformar</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-prazo">Quando pretende começar?</label>
+            <select id="f-prazo" name="prazo" required>
+              <option value="">Selecione</option>
+              <option>O quanto antes</option>
+              <option>No primeiro semestre de 2027</option>
+              <option>No segundo semestre de 2027</option>
+              <option>Ainda estou pesquisando</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-navy">Continuar no WhatsApp</button>
+          <p class="nota">O WhatsApp abre com a mensagem pronta. É só enviar.</p>
+          <p class="ok" id="ok" role="status">Agora envie a mensagem no WhatsApp que abriu.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="wrap">
+      <img src="images/logo/logo-horizontal-branco-areia.png" alt="Assis Carrer Arquitetura" />
+      <p>Centro Empresarial Aquarius, Torre B, sala 709, São José dos Campos/SP</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5512981534551?text=Ol%C3%A1!%20Quero%20um%20projeto%20para%202027." target="_blank" rel="noopener" class="wa" data-wa aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+  </a>
+
+  <script src="canal.js"></script>
+  <script>
+    (function () {
+      var WA = '5512981534551', FRASE = 'Olá! Quero um projeto para 2027.', PAG = 'lp-2027';
+      var $ = function (s) { return document.querySelector(s); };
+      document.documentElement.classList.add('js');
+
+      function evento(n, p) {
+        p = Object.assign({page: PAG}, p);
+        if (window.gtag) window.gtag('event', n, p);
+        if (window.dataLayer) window.dataLayer.push(Object.assign({event: n}, p));
+        if (window.fbq) window.fbq('trackCustom', n, p);
+      }
+      function conversao() {
+        if (window.gtag) window.gtag('event', 'conversion', {send_to: 'AW-18186496405/F0xNCI3x6bIcEJXT_99D', value: 2500.0, currency: 'BRL'});
+        if (window.fbq) window.fbq('track', 'Lead', {value: 2500, currency: 'BRL'});
+      }
+
+      // Abas: cada momento preenche o formulário e a mensagem do WhatsApp
+      var tabs = [].slice.call(document.querySelectorAll('[role=tab]')), sel = $('#f-momento');
+      function links(m) {
+        var t = FRASE + (m && m !== 'Outro' ? ' Meu momento: ' + m.toLowerCase() + '.' : '');
+        document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t); });
+      }
+      function abrir(tab, escolhido) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on);
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (escolhido) { sel.value = tab.textContent; links(sel.value); }
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { abrir(t, true); evento('momento_select', {momento: t.id.slice(2)}); });
+        t.addEventListener('keydown', function (e) {
+          var d = {ArrowRight: 1, ArrowLeft: -1}[e.key];
+          if (d) { var n = tabs[(i + d + tabs.length) % tabs.length]; n.focus(); n.click(); }
+        });
+      });
+      // ?momento=planta | chaves | construir | reforma abre direto no caso (para usar nos anúncios)
+      var ini = document.getElementById('t-' + new URLSearchParams(location.search).get('momento'));
+      abrir(ini || tabs[0], !!ini);
+
+      sel.addEventListener('change', function () { links(sel.value); });
+      document.querySelectorAll('[data-momento]').forEach(function (a) {
+        a.addEventListener('click', function () { sel.value = a.dataset.momento; links(sel.value); });
+      });
+      document.querySelectorAll('[data-wa]').forEach(function (a) {
+        a.addEventListener('click', function () { evento('whatsapp_click', {momento: sel.value || 'nao informado'}); conversao(); });
+      });
+
+      $('#form27').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var d = Object.fromEntries(new FormData(this));
+        evento('lead_form_submit', {tipo_projeto: d.momento, prazo: d.prazo});
+        conversao();
+        $('#ok').classList.add('show');
+        window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(
+          FRASE + '\n\nNome: ' + d.nome + '\nWhatsApp: ' + d.whatsapp + '\nMomento: ' + d.momento + '\nQuando pretende começar: ' + d.prazo), '_blank');
+      });
+
+      // No formulário já existe botão de WhatsApp: o flutuante sai para não cobrir os campos
+      if (window.IntersectionObserver) new IntersectionObserver(function (es) {
+        $('.wa').classList.toggle('some', es[0].isIntersecting);
+      }).observe($('#form27'));
+
+      var s75 = false;
+      addEventListener('scroll', function () {
+        if (!s75 && (scrollY + innerHeight) / document.body.scrollHeight >= .75) { s75 = true; evento('scroll_75'); }
+      }, {passive: true});
+    })();
+  </script>
+</body>
+</html>

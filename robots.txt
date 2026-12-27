@@ -5,6 +5,7 @@ Allow: /
 Disallow: /lp-apartamento.html
 Disallow: /lp-comercial.html
 Disallow: /lp-black-friday.html
+Disallow: /lp-2027.html
 
 # Propostas privadas
 Disallow: /proposta-assis-carrer.html
